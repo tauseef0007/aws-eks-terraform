@@ -5,8 +5,8 @@
 crash.log
 
 # Terraform variable files
-*.tfvars
-!terraform.tfvars.example
+# *.tfvars
+# !terraform.tfvars.example
 
 # Terraform lock
 .terraform.lock.hcl
